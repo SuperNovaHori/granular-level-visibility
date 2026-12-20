@@ -17,6 +17,8 @@ In Foundry VTT v14's native Levels system, adding another Level to **Visible Lev
 
 Adds three multi-select fields directly below the native **Visible Levels** setting in the **Level Configuration** sheet:
 
+![Granular Level Visibility options in Level Configuration](assets/level-config.png)
+
 - **Visible Levels (Tokens):** Additional Levels from which Tokens are visible when viewing the current Level.
 - **Visible Levels (Background):** Additional Levels from which Background textures are rendered when viewing the current Level.
 - **Visible Levels (Foreground):** Additional Levels from which Foreground textures are rendered when viewing the current Level.
