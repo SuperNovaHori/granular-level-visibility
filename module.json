@@ -1,0 +1,48 @@
+{
+  "id": "granular-level-visibility",
+  "title": "Granular Level Visibility",
+  "description": "Separates Level visibility in Foundry VTT v14 so you can independently show Tokens, Background, and Foreground from other Levels.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.370"
+  },
+  "authors": [
+    {
+      "name": "Nova527",
+      "email": "nova527arc@gmail.com",
+      "url": "https://github.com/SuperNovaHori"
+    }
+  ],
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "pt-BR",
+      "name": "Português (Brasil)",
+      "path": "lang/pt-BR.json"
+    }
+  ],
+  "relationships": {
+    "recommends": [
+      {
+        "id": "lib-wrapper",
+        "type": "module",
+        "compatibility": {}
+      }
+    ]
+  },
+  "url": "https://github.com/SuperNovaHori/granular-level-visibility",
+  "manifest": "https://github.com/SuperNovaHori/granular-level-visibility/releases/latest/download/module.json",
+  "download": "https://github.com/SuperNovaHori/granular-level-visibility/releases/download/v1.0.0/module.zip",
+  "readme": "https://github.com/SuperNovaHori/granular-level-visibility/blob/main/README.md",
+  "bugs": "https://github.com/SuperNovaHori/granular-level-visibility/issues",
+  "license": "https://github.com/SuperNovaHori/granular-level-visibility/blob/main/LICENSE",
+  "changelog": "https://github.com/SuperNovaHori/granular-level-visibility/releases"
+}

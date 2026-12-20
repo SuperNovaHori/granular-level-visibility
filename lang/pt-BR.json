@@ -1,0 +1,18 @@
+{
+  "GRANULAR_LEVEL_VISIBILITY": {
+    "FIELDS": {
+      "visibleTokensLevels": {
+        "label": "Levels Visíveis (Tokens)",
+        "hint": "Levels adicionais dos quais os Tokens ficam visíveis ao visualizar este Level (aditivo ao Visible Levels nativo)."
+      },
+      "visibleBackgroundLevels": {
+        "label": "Levels Visíveis (Background)",
+        "hint": "Levels adicionais dos quais as texturas de Background são renderizadas ao visualizar este Level (aditivo ao Visible Levels nativo)."
+      },
+      "visibleForegroundLevels": {
+        "label": "Levels Visíveis (Foreground)",
+        "hint": "Levels adicionais dos quais as texturas de Foreground são renderizadas ao visualizar este Level (aditivo ao Visible Levels nativo)."
+      }
+    }
+  }
+}
